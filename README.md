@@ -1,6 +1,6 @@
 # my_ai_portfolio
 Messy Data Cleaning Assistant: upload a messy contacts CSV, get a pandas quality report and AI-suggested cleaning rules (Groq LLM), approve each fix, and download the cleaned file plus a full change log. AI suggests, you approve, pandas executes. Includes prompt templates, tests and reflection.
-# Messy Data Cleaning Assistant 🧹
+# Messy Data Cleaning Assistant 
 
 ## Overview
 The Messy Data Cleaning Assistant is an intelligent data-quality application that detects problems in a messy contacts CSV file and suggests cleaning steps. The user reviews and approves each step before it runs. It combines pandas profiling with a Groq-hosted Large Language Model (LLM) to suggest fixes, while pandas code executes every approved change.
@@ -72,7 +72,7 @@ Automated tests cover validation, phone / date / email / city cleaning, AI error
 ```bash
 cd 4-ai-mini-project
 pip install -r requirements.txt
-copy .env.example .env      # add your Groq API key to .env
+copy .env.example .env      
 streamlit run app.py
 ```
 
