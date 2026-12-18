@@ -1,0 +1,6 @@
+Below is a list of distinct city values from a contacts file. Some are spelling variants of the
+same city. Return ONLY JSON: {"mapping": {"<variant as written>": "<standard city name>"}}
+Only include values that should change.
+
+CITIES:
+{cities_json}

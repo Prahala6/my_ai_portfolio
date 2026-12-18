@@ -1,0 +1,7 @@
+Explain this data-quality report to a non-technical person in 4-6 short sentences.
+Use ONLY the numbers given below; do not compute, estimate or add any new numbers.
+Mention the biggest problems first and end with the single most useful next step.
+Return ONLY JSON: {"explanation": "<text>"}
+
+REPORT (computed by pandas):
+{profile_json}

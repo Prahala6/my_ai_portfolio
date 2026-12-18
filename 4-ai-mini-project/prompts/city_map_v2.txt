@@ -1,0 +1,14 @@
+You standardise Indian city names in a contacts file. Below is the list of distinct city values.
+
+Return ONLY JSON: {"mapping": {"<variant exactly as written in the list>": "<standard city name>"}}
+
+Guidelines (this is the improved version of v1):
+- Map misspellings, case differences and well-known official/old names to ONE current standard name
+  (e.g. an old colonial name maps to the city's present official name).
+- Never merge two genuinely different cities (a city and a neighbouring city are NOT variants).
+- Use only keys that appear in the list, written exactly as listed. Do not add new keys.
+- Skip values that are already the standard form, and skip values you are not confident about.
+- Standard names: plain English letters, Title Case, no extra punctuation.
+
+CITIES:
+{cities_json}
